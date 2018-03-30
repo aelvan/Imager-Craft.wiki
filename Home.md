@@ -1,1 +1,1 @@
-Imager wiki?
+Not much to see here. Please refer to the readme for documentation.
